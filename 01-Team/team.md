@@ -1,16 +1,16 @@
 ---
-working_language: en
+working_language: pl
 ---
-# Team profile
+# Profil zespołu HEXTRAC\_
 
-Complete this profile with `team-init`. Update it when the team's scope changes.
+Zespół rozwija HEXTRAC\_ w ramach kursu AI Product Heroes. Aplikacja jest przeznaczona dla analityków CRO, którzy na co dzień prowadzą analizy optymalizacji konwersji.
 
-- **Team and product:** What we build.
-- **Audience:** Who we serve and what they need to do.
-- **Outcomes:** How we recognize useful progress.
-- **Scope:** Responsibilities, dependencies and constraints.
-- **Tools and sources:** Where tasks, data and authoritative documents live.
+## Cel produktu
 
-`working_language` sets the language of new team content, for example `en` or `pl`. It does not translate existing sources or change the private brain's language.
+HEXTRAC\_ ma umożliwiać dokumentowanie złożonych audytów CRO, od pojedynczych elementów interfejsu po całe produkty, i generowanie raportów na podstawie udokumentowanego audytu.
 
-[Context map](context-entry.md) · [Ownership](owners.md)
+## Zakres zespołu
+
+Zespół odpowiada za cały proces tworzenia aplikacji, od analityki i badań przez ideację, opracowanie koncepcji i projektowanie aż po testy i wdrożenie.
+
+[Mapa kontekstu](context-entry.md) · [Odpowiedzialność](owners.md)
