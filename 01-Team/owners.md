@@ -1,5 +1,5 @@
 ---
-steward: null
+steward: aiproductheroes3lk
 areas:
   product:
     owner: null
@@ -11,18 +11,20 @@ areas:
     owner: null
     backup: null
   maintenance:
-    owner: null
+    owner: aiproductheroes3lk
     backup: null
 ---
-# Ownership
+# Odpowiedzialność
 
-Assign a `steward` before adding knowledge or project pages. For each area in use, assign an `owner` and a different `backup`. Use real GitHub logins when mapping these responsibilities to [CODEOWNERS](../.github/CODEOWNERS). A file does not grant repository access.
+Opiekunem zespołowego Second Brain jest `aiproductheroes3lk`. Na etapie konfiguracji rola obejmuje utrzymanie bazy. Przypisanie właścicieli pozostałych obszarów i zastępców pozostaje otwarte.
 
-| Area | Typical content |
+| Obszar | Typowa zawartość |
 | --- | --- |
-| `product` | Projects, decisions and open questions |
-| `domain` | Definitions and metrics |
-| `research` | Customer knowledge and research practices |
-| `maintenance` | Repository instructions and skills |
+| `product` | Projekty, decyzje i otwarte pytania |
+| `domain` | Definicje i metryki |
+| `research` | Wiedza o klientach i praktyki badawcze |
+| `maintenance` | Instrukcje repozytorium i skille |
 
-The backup reviews when the owner authored the change or is unavailable. The steward resolves missing assignments. A page can name its own `owner`; the area's backup still applies. Adapt the areas to the actual team. Reviewer is a role on a specific PR, not a permanent repository-wide assignment; a change spanning several areas needs review coverage for those areas.
+Dla używanego obszaru wyznacz właściciela i inną osobę jako zastępcę. Zastępca recenzuje zmianę, gdy właściciel jest jej autorem lub jest niedostępny. Opiekun pomaga ustalić brakujące przypisania. Każdy PR ma recenzentów odpowiednich do zakresu zmiany.
+
+[Konfiguracja CODEOWNERS](../.github/CODEOWNERS)
